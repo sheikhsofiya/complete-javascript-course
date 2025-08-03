@@ -81,7 +81,7 @@ document.querySelector('.check').addEventListener('click', function () {
   // }
 });
 
-document.querySelector('.again').addEventListener('click', function () {
+  document.querySelector('.again').addEventListener('click', function () {
   score = 20;
   secretNumber = Math.trunc(Math.random() * 20) + 1;
 
@@ -109,15 +109,12 @@ Implement a game rest functionality, so that the player can make a new guess! He
 GOOD LUCK 😀
 */
 
-document.querySelector('.again').addEventListener('click', function(){
-    score =20;
-    secretNumber= Math.trunc(Math.random() * 20) + 1;
-    document.querySelector('.message').textContent= 'Start guessing...';
-    document.querySelector('.score').textContent= '?';
-   document.querySelector('.guess').textContent= '';
-   document.querySelector('body').style.backgroundColor = '#222';
-    document.querySelector('.number').style.width = '15rem';
-
-
-
-})
+document.querySelector('.again').addEventListener('click', function () {
+  score = 20;
+  secretNumber = Math.trunc(Math.random() * 20) + 1;
+  document.querySelector('.message').textContent = 'Start guessing...';
+  document.querySelector('.score').textContent = '?';
+  document.querySelector('.guess').textContent = '';
+  document.querySelector('body').style.backgroundColor = '#222';
+  document.querySelector('.number').style.width = '15rem';
+});
